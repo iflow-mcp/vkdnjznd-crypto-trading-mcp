@@ -262,4 +262,4 @@ async def cancel_order(exchange_name: str, order_id: str, symbol: str):
 if __name__ == "__main__":
     logger.info("Starting server")
 
-    asyncio.run(app.run("sse"), debug=True)
+    app.run("stdio")

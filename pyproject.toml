@@ -1,5 +1,5 @@
 [project]
-name = "crypto_mcp"
+name = "iflow-mcp_vkdnjznd_crypto_mcp"
 version = "0.1.0"
 description = "MCP Server for Trading Cryptocurrency"
 dependencies = [
@@ -30,3 +30,9 @@ test = [
 [build-system]
 requires = ["hatchling"]
 build-backend = "hatchling.build"
+
+[project.scripts]
+crypto-mcp = "crypto_trading_mcp.server:app"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/crypto_trading_mcp"]
